@@ -14,7 +14,8 @@
         "ms-dotnettools.csharp",       // C# tools
         "eamodio.gitlens",             // GitLens for Git history
         "ms-azuretools.vscode-docker", // Docker support
-        "editorconfig.editorconfig",   // EditorConfig support
+        "editorconfig.editorconfig"   // EditorConfig support
       ]
     }
-  },
+  }
+}
