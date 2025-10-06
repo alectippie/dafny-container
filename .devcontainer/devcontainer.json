@@ -5,13 +5,16 @@
     "context": "..",
     "options": ["--network=host"]
   },
+  "runArgs": ["--network=host"],
   "remoteUser": "vscode",
   "customizations": {
     "vscode": {
       "extensions": [
-        "dafny-lang.ide-vscode",
-        "ms-dotnettools.csharp"
+        "dafny-lang.ide-vscode",       // Dafny support
+        "ms-dotnettools.csharp",       // C# tools
+        "eamodio.gitlens",             // GitLens for Git history
+        "ms-azuretools.vscode-docker", // Docker support
+        "editorconfig.editorconfig",   // EditorConfig support
       ]
     }
-  }
-}
+  },
