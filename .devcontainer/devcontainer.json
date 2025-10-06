@@ -1,0 +1,17 @@
+{
+  "name": "Dafny Dev",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": "..",
+    "options": ["--network=host"]
+  },
+  "remoteUser": "vscode",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dafny-lang.ide-vscode",
+        "ms-dotnettools.csharp"
+      ]
+    }
+  }
+}
